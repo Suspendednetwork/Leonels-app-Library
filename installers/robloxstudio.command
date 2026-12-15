@@ -26,7 +26,7 @@ fi
 echo "Detected version: $ROBLOX_VERSION"
 
 # --- CLEAN ---
-echo "Cleaning up previous Roblox Studio installations..."
+echo "Removing roblox Studio installer files."
 
 INSTALL_DIR="$HOME/Applications"
 
@@ -40,7 +40,7 @@ rm -rf \
     "/tmp/RobloxStudio.zip" \
     "/tmp/RobloxStudioExtract"
 
-echo "Blocked files cleaned successfully."
+echo "Blocked installer files removed successfully."
 
 # --- ARCH DETECTION ---
 ARCH="mac/arm64"
