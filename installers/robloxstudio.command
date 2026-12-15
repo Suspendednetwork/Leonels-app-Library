@@ -26,7 +26,21 @@ fi
 echo "Detected version: $ROBLOX_VERSION"
 
 # --- CLEAN ---
-rm -rf ~/Applications/rs.app ~/Applications/RobloxStudio.app /tmp/RobloxStudio.zip /tmp/RobloxStudioExtract
+echo "Cleaning up previous Roblox Studio installations..."
+
+INSTALL_DIR="$HOME/Applications"
+
+# Remove old app installations and installer files
+rm -rf \
+    "$INSTALL_DIR/rs.app" \
+    "$INSTALL_DIR/RobloxStudio.app" \
+    "$INSTALL_DIR/RobloxStudioInstaller.app" \
+    "$INSTALL_DIR/RobloxStudioInstaller" \
+    "$INSTALL_DIR/RobloxStudioInstaller.command" \
+    "/tmp/RobloxStudio.zip" \
+    "/tmp/RobloxStudioExtract"
+
+echo "Blocked files cleaned successfully."
 
 # --- ARCH DETECTION ---
 ARCH="mac/arm64"
